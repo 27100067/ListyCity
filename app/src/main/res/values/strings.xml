@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ListyCity</string>
+    <string name="delete_button_text">Delete</string>
+    <string name="add_button_text">Add</string>
+</resources>
